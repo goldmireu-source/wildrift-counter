@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#0D0D1A</color>
+    <color name="gold">#C89B3C</color>
+    <color name="white">#FFFFFF</color>
+    <color name="divider">#1A1A2E</color>
+
+    <!-- Chip selectors -->
+    <color name="chip_text_selected">#0D0D1A</color>
+    <color name="chip_text_default">#AAAAAA</color>
+    <color name="chip_bg_selected">#C89B3C</color>
+    <color name="chip_bg_default">#191930</color>
+    <color name="chip_stroke_selected">#C89B3C</color>
+    <color name="chip_stroke_default">#333355</color>
+</resources>
